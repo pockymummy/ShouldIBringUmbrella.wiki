@@ -23,7 +23,8 @@ I speculated the magic for these tricks lie within **QuickStartsRoutes.scala**. 
 
 I try added in my own routes.
 
-> def testRoutes[F[_]: Sync](): HttpRoutes[F] = {
+```
+ def testRoutes[F[_]: Sync](): HttpRoutes[F] = {
     val dsl = new Http4sDsl[F] {}
     import dsl._
     HttpRoutes.of[F] {
@@ -31,12 +32,14 @@ I try added in my own routes.
       Ok("This is my test routes")
     }
   }
+```
 
 Then I add my own routes to the App in **QuickstartServer.scala**
-> httpApp = (
+```
+ httpApp = (
         QuickstartRoutes.helloWorldRoutes[F](helloWorldAlg) <+>
         QuickstartRoutes.jokeRoutes[F](jokeAlg) <+>
           QuickstartRoutes.testRoutes[F]()
       ).orNotFound
-
+```
 After rerun the set run, I can enter `http://localhost:8080/test` in the browser to get my own defined result.
