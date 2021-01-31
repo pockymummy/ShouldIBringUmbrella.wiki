@@ -1,0 +1,1 @@
+While I try to separate example code to dedicate module. I found that if there are many main class in the module and we don't config main class in build.sbt, when we do sbt run it will ask us to choose main class. This is so cool
