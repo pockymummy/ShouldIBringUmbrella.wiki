@@ -23,14 +23,3 @@ Class MyClass extends LazyLogging {
   logger.debug("This is very convenient ;-)")
 }
 ```
-
-Set Log level by put logback.xml in resources folder
-```
-<configuration>
-    <appender name="stdout" class="ch.qos.logback.core.ConsoleAppender"/>
-
-    <root level="info">
-        <appender-ref ref="stdout"/>
-    </root>
-</configuration>
-```
