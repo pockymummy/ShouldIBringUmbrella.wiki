@@ -24,7 +24,7 @@ Class MyClass extends LazyLogging {
 }
 ```
 
-Set Log level by put logbook.xml in resources folder
+Set Log level by put logback.xml in resources folder
 ```
 <configuration>
     <appender name="stdout" class="ch.qos.logback.core.ConsoleAppender"/>
